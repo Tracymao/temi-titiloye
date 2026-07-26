@@ -1,5 +1,5 @@
-import { Hero } from "@/components/hero/hero";
 import { Navbar } from "@/components/navigation/navbar";
+import { Hero } from "@/components/hero/hero";
 
 export default function Home() {
   return (
