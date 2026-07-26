@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 type ButtonProps = {
   href: string;
   children: React.ReactNode;
-  variant?: "primary" | "secondary";
+  variant?: "primary" | "secondary" | "outline";
 };
 
 export function Button({
@@ -16,7 +16,7 @@ export function Button({
     <Link
       href={href}
       className={cn(
-        "inline-flex h-12 items-center justify-center rounded-full px-8 font-medium transition-all duration-300",
+        "inline-flex h-12 items-center justify-center rounded-full px-8 font-medium transition-all transition-transform duration-300 will-change-transform",
         "hover:-translate-y-1 hover:shadow-2xl",
         variant === "primary"
           ? "bg-violet-600 text-white hover:bg-violet-500 hover:shadow-violet-500/30"
