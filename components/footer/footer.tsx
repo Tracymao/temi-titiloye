@@ -1,0 +1,46 @@
+import Link from "next/link";
+import { Container } from "@/components/shared/container";
+
+const links = [
+  { label: "About", href: "#about" },
+  { label: "Experience", href: "#experience" },
+  { label: "Projects", href: "#projects" },
+  { label: "Tech Stack", href: "#tech-stack" },
+  { label: "Contact", href: "#contact" },
+];
+
+export function Footer() {
+  return (
+    <footer className="border-t border-white/10 py-10">
+      <Container>
+        <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
+          <div>
+            <h3 className="font-heading text-xl font-bold text-white">
+              Temi Titiloye
+            </h3>
+
+            <p className="mt-2 text-slate-400">
+              Data Engineer • Cloud • AI • Analytics
+            </p>
+          </div>
+
+          <nav className="flex flex-wrap justify-center gap-6">
+            {links.map((link) => (
+              <Link
+                key={link.label}
+                href={link.href}
+                className="text-slate-400 transition hover:text-violet-400"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+
+          <p className="text-sm text-slate-500">
+            © {new Date().getFullYear()} Temi Titiloye
+          </p>
+        </div>
+      </Container>
+    </footer>
+  );
+}

@@ -1,0 +1,33 @@
+import Link from "next/link";
+import { Container } from "@/components/shared/container";
+
+export function CTA() {
+  return (
+    <section className="py-32">
+      <Container>
+        <div className="rounded-[2rem] border border-white/10 bg-gradient-to-br from-violet-600/20 to-slate-900 p-12 text-center backdrop-blur-xl md:p-20">
+          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-violet-400">
+            Let's Build Together
+          </p>
+
+          <h2 className="mt-6 font-heading text-4xl font-bold text-white md:text-6xl">
+            Ready to turn data into decisions?
+          </h2>
+
+          <p className="mx-auto mt-8 max-w-2xl text-lg leading-8 text-slate-300">
+            Whether you're building a modern data platform, improving analytics,
+            or exploring AI-driven solutions, I'd love to hear about your
+            project.
+          </p>
+
+          <Link
+            href="#contact"
+            className="mt-10 inline-flex h-12 items-center justify-center rounded-full bg-violet-600 px-8 font-medium text-white transition hover:bg-violet-500"
+          >
+            Get In Touch
+          </Link>
+        </div>
+      </Container>
+    </section>
+  );
+}
