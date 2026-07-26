@@ -12,9 +12,10 @@ const sora = Sora({
   variable: "--font-sora",
 });
 
-export const metadata: Metadata = {
-  title: "Temi Titiloye",
-  description: "Building the invisible systems behind extraordinary products.",
+export const metadata = {
+  title: "Temi Titiloye | Data Engineer",
+  description:
+    "Data Engineer specialising in cloud platforms, analytics engineering, AI and scalable data solutions.",
 };
 
 export default function RootLayout({
