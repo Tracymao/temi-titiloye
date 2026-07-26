@@ -1,36 +1,118 @@
+"use client";
+
+import { useRef } from "react";
+import {
+  motion,
+  useMotionValue,
+  useSpring,
+} from "framer-motion";
+
+import type { Project } from "@/types/project";
+import { ProjectImage } from "./project-image";
+import { ProjectContent } from "./project-content";
+import { ProjectSpotlight } from "./project-spotlight";
+
 type ProjectCardProps = {
-  title: string;
-  description: string;
-  tags: string[];
+  project: Project;
 };
 
 export function ProjectCard({
-  title,
-  description,
-  tags,
+  project,
 }: ProjectCardProps) {
+  const cardRef = useRef<HTMLDivElement>(null);
+
+  const mouseX = useMotionValue(0);
+  const mouseY = useMotionValue(0);
+
+  const rotateX = useSpring(0, {
+    stiffness: 180,
+    damping: 20,
+  });
+
+  const rotateY = useSpring(0, {
+    stiffness: 180,
+    damping: 20,
+  });
   return (
-    <article className="group rounded-3xl border border-white/10 bg-white/5 p-8 transition-all hover:-translate-y-2 hover:border-violet-500/40">
-      <div className="aspect-video rounded-2xl bg-gradient-to-br from-violet-600/20 to-slate-800" />
+    <motion.article
+      ref={cardRef}
+      style={{
+        rotateX,
+        rotateY,
+        transformPerspective: 1200,
+      }}
+      onMouseMove={handleMouseMove}
+      onMouseLeave={handleMouseLeave}
+      className="
+        group
+        relative
+        overflow-hidden
+        rounded-3xl
+        border
+        border-white/10
+        bg-white/5
+        p-8
+        transition-all
+        duration-500
+        hover:-translate-y-2
+        hover:border-violet-500/40
+        hover:shadow-[0_30px_90px_rgba(139,92,246,.22)]
+        will-change-transform
+      "
+    >
+      <ProjectSpotlight
+        mouseX={mouseX}
+        mouseY={mouseY}
+      />
 
-      <h3 className="mt-8 text-2xl font-semibold text-white">
-        {title}
-      </h3>
+      <div
+        className="
+        absolute
+        inset-0
+        rounded-3xl
+        opacity-0
+        transition-opacity
+        duration-500
+        group-hover:opacity-100
+        pointer-events-none
+        bg-[linear-gradient(135deg,rgba(139,92,246,.35),transparent_35%,transparent_65%,rgba(168,85,247,.35))]
+        [mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)]
+        p-[1px]"
+      />
+      <ProjectImage project={project} />
 
-      <p className="mt-4 leading-8 text-slate-400">
-        {description}
-      </p>
-
-      <div className="mt-8 flex flex-wrap gap-3">
-        {tags.map((tag) => (
-          <span
-            key={tag}
-            className="rounded-full bg-violet-500/10 px-4 py-2 text-sm text-violet-300"
-          >
-            {tag}
-          </span>
-        ))}
-      </div>
-    </article>
+      <ProjectContent project={project} />
+    </motion.article>
   );
+
+  function handleMouseMove(
+  e: React.MouseEvent<HTMLDivElement>
+) {
+  if (!cardRef.current) return;
+
+  const rect = cardRef.current.getBoundingClientRect();
+
+  const x = e.clientX - rect.left;
+  const y = e.clientY - rect.top;
+
+  mouseX.set(x);
+  mouseY.set(y);
+
+  const rotateAmount = 8;
+
+  rotateX.set(
+    ((y - rect.height / 2) / rect.height) *
+      -rotateAmount
+  );
+
+  rotateY.set(
+    ((x - rect.width / 2) / rect.width) *
+      rotateAmount
+  );
+}
+
+function handleMouseLeave() {
+  rotateX.set(0);
+  rotateY.set(0);
+}
 }
