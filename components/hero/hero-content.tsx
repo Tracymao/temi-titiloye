@@ -1,6 +1,6 @@
 import { Container } from "@/components/shared/container";
-import { HeroButtons } from "./hero-buttons";
-import { ScrollIndicator } from "./scroll-indicator";
+import { HeroButtons } from "@components/hero/hero-buttons";
+import { ScrollIndicator } from "@components/hero/scroll-indicator";
 
 import { motion } from "framer-motion";
 
@@ -14,6 +14,9 @@ export function HeroContent() {
   return (
     <Container className="relative z-10">
       <div className="flex min-h-screen items-center pt-24">
+        <div className="max-w-5xl">
+          <p className="mb-6 text-sm font-semibold uppercase tracking-[0.35em] text-violet-400">
+=========
         <motion.div
           className="max-w-4xl"
           variants={staggerContainer}
@@ -21,6 +24,10 @@ export function HeroContent() {
           animate="visible">
           <motion.p variants={fadeUp}
             className="mb-4 text-sm font-medium uppercase tracking-[0.3em] text-violet-400">
+=======
+        <div className="max-w-5xl">
+          <p className="mb-6 text-sm font-semibold uppercase tracking-[0.35em] text-violet-400">
+>>>>>>> 5b35ef7b4c8a67939dbef5b054120bfcacd7905e
             Data Engineer · Cloud · Analytics · AI
           </motion.p>
           
@@ -67,10 +74,12 @@ export function HeroContent() {
             I build cloud-native data solutions, engineer reliable pipelines, and create analytics platforms that help organizations make smarter decisions.
           </motion.p>
           
+<<<<<<< HEAD
           <motion.div variants={fadeUp}>
             <HeroButtons />
           </motion.div>
         </motion.div>
+>>>>>>>>> Temporary merge branch 2
       </div>
 
       <motion.div variants={fadeUp}>
