@@ -2,41 +2,80 @@ import { Container } from "@/components/shared/container";
 import { HeroButtons } from "./hero-buttons";
 import { ScrollIndicator } from "./scroll-indicator";
 
+import { motion } from "framer-motion";
+
+import {
+  fadeUp,
+  staggerContainer,
+  revealLine,
+} from "@/lib/animations";
+
 export function HeroContent() {
   return (
     <Container className="relative z-10">
       <div className="flex min-h-screen items-center pt-24">
-        <div className="max-w-5xl">
-          <p className="mb-6 text-sm font-semibold uppercase tracking-[0.35em] text-violet-400">
+        <motion.div
+          className="max-w-4xl"
+          variants={staggerContainer}
+          initial="hidden"
+          animate="visible">
+          <motion.p variants={fadeUp}
+            className="mb-4 text-sm font-medium uppercase tracking-[0.3em] text-violet-400">
             Data Engineer · Cloud · Analytics · AI
-          </p>
+          </motion.p>
           
-          <h1
-            className="font-heading text-6xl font-bold leading-[0.92]
-            tracking-[-0.04em] text-white
-            md:text-8xl xl:text-[8rem]"
-          >
+          {/* <motion.h1 variants={fadeUp}
+            className="font-heading text-5xl font-bold leading-tight text-white md:text-7xl lg:text-8xl">
             Temi
             <span className="block bg-gradient-to-r from-white via-violet-300 to-violet-500 bg-clip-text text-transparent">
               Titiloye
             </span>
-          </h1>
+          </motion.h1> */}
           
-          <p className="mt-10 max-w-2xl text-xl leading-9 text-slate-300">
+          <motion.h1
+            className="font-heading text-5xl font-bold leading-tight text-white md:text-7xl lg:text-8xl">
+            <span className="block overflow-hidden">
+              <motion.span
+                className="block"
+                variants={revealLine}
+                custom={0}
+              >
+                Temi
+              </motion.span>
+            </span>
+
+            <span className="block overflow-hidden bg-gradient-to-r from-white via-violet-300 to-violet-500 bg-clip-text text-transparent">
+              <motion.span
+                className="block"
+                variants={revealLine}
+                custom={1}
+              >
+                Titiloye
+              </motion.span>
+            </span>
+          </motion.h1>
+
+          <motion.p variants={fadeUp}
+            className="mt-8 max-w-2xl text-lg leading-8 text-slate-300">
             {/* Building the invisible systems behind extraordinary products. */}
             Designing scalable data platforms that transform complex data into reliable insights for modern businesses.
-          </p>
+          </motion.p>
           
-          <p className="mt-6 max-w-xl text-slate-400 leading-8">
+          <motion.p variants={fadeUp}
+            className="mt-6 max-w-2xl text-slate-400">
             {/* I design and build resilient data platforms that transform raw information into trusted insights—helping organizations make faster, smarter decisions. */}
             I build cloud-native data solutions, engineer reliable pipelines, and create analytics platforms that help organizations make smarter decisions.
-          </p>
+          </motion.p>
           
-          <HeroButtons />
-        </div>
+          <motion.div variants={fadeUp}>
+            <HeroButtons />
+          </motion.div>
+        </motion.div>
       </div>
 
-      <ScrollIndicator />
+      <motion.div variants={fadeUp}>
+        <ScrollIndicator />
+      </motion.div>
     </Container>
   );
 }

@@ -1,6 +1,7 @@
 import { Container } from "@/components/shared/container";
 import { SectionHeading } from "@/components/shared/section-heading";
-import { ProjectCard } from "./project-card";
+import { ProjectCard } from "@/components/projects/project-card";
+import { Reveal } from "@/components/animations/reveal";
 
 const projects = [
   {
@@ -20,18 +21,20 @@ const projects = [
 export function FeaturedProjects() {
   return (
     <section id="projects" className="py-32">
-      <Container>
-        <SectionHeading
-          eyebrow="Projects"
-          title="Selected work."
-        />
-
-        <div className="mt-20 grid gap-8 lg:grid-cols-2">
-          {projects.map((project) => (
-            <ProjectCard key={project.title} {...project} />
-          ))}
-        </div>
-      </Container>
+      <Reveal direction="right">
+        <Container>
+          <SectionHeading
+            eyebrow="Projects"
+            title="Selected work."
+          />
+  
+          <div className="mt-20 grid gap-8 lg:grid-cols-2">
+            {projects.map((project) => (
+              <ProjectCard key={project.title} {...project} />
+            ))}
+          </div>
+        </Container>
+      </Reveal>
     </section>
   );
 }

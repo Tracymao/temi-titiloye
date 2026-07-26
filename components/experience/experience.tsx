@@ -1,5 +1,6 @@
 import { Container } from "@/components/shared/container";
 import { SectionHeading } from "@/components/shared/section-heading";
+import { Reveal } from "@/components/animations/reveal";
 
 const experience = [
   {
@@ -21,33 +22,35 @@ const experience = [
 export function Experience() {
   return (
     <section id="experience" className="py-32">
-      <Container>
-        <SectionHeading
-          eyebrow="Experience"
-          title="A career built around data, governance and technology."
-        />
-
-        <div className="mt-20 space-y-8">
-          {experience.map((job) => (
-            <div
-              key={job.role}
-              className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-md transition hover:border-violet-500/40"
-            >
-              <p className="text-sm text-violet-400">{job.period}</p>
-
-              <h3 className="mt-3 text-2xl font-semibold text-white">
-                {job.role}
-              </h3>
-
-              <p className="mt-1 text-slate-400">{job.company}</p>
-
-              <p className="mt-6 leading-8 text-slate-300">
-                {job.description}
-              </p>
-            </div>
-          ))}
-        </div>
-      </Container>
+      <Reveal direction="left">
+        <Container>
+          <SectionHeading
+            eyebrow="Experience"
+            title="A career built around data, governance and technology."
+          />
+  
+          <div className="mt-20 space-y-8">
+            {experience.map((job) => (
+              <div
+                key={job.role}
+                className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-md transition hover:border-violet-500/40"
+              >
+                <p className="text-sm text-violet-400">{job.period}</p>
+            
+                <h3 className="mt-3 text-2xl font-semibold text-white">
+                  {job.role}
+                </h3>
+            
+                <p className="mt-1 text-slate-400">{job.company}</p>
+            
+                <p className="mt-6 leading-8 text-slate-300">
+                  {job.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </Container>
+      </Reveal>
     </section>
   );
 }
