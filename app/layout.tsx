@@ -15,9 +15,82 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  title: "Temi Titiloye | Data Engineer",
+  metadataBase: new URL("https://temi-titiloye.vercel.app/"), 
+
+  title: {
+    default: "Temi Titiloye | Data Engineer",
+    template: "%s | Temi Titiloye",
+  },
+
   description:
     "Data Engineer specialising in cloud platforms, analytics engineering, AI and scalable data solutions.",
+
+  keywords: [
+    "Data Engineer",
+    "Data Analyst",
+    "Data Scientist",
+    "Cloud Engineer",
+    "Azure",
+    "Python",
+    "R",
+    "SQL",
+    "Analytics Engineering",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Power BI",
+    "DAX",
+    "Tableau",
+    "Microsoft Excel",
+    "Databricks",
+    "Portfolio",
+  ],
+
+  authors: [
+    {
+      name: "Temi Titiloye",
+    },
+  ],
+
+  creator: "Temi Titiloye",
+
+  openGraph: {
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Temi Titiloye Portfolio",
+      },
+    ],
+
+    title: "Temi Titiloye | Data Engineer",
+    description:
+      "Building scalable cloud and AI-powered data solutions.",
+
+    url: "https://temi-titiloye.vercel.app/",
+
+    siteName: "Temi Titiloye",
+
+    locale: "en_GB",
+
+    type: "website",
+  },
+
+  twitter: {
+    images: ["/og-image.png"],
+
+    card: "summary_large_image",
+
+    title: "Temi Titiloye | Data Engineer",
+
+    description:
+      "Building scalable cloud and AI-powered data solutions.",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({

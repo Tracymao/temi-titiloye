@@ -22,7 +22,7 @@ export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   
   useMotionValueEvent(scrollY, "change", (latest) => {
-    setScrolled(latest > 40);
+    setScrolled(latest > 60);
   });
 
   return (
@@ -71,8 +71,8 @@ export function Navbar() {
               }}
               transition={{
                 type: "spring",
-                stiffness: 400,
-                damping: 18,
+                stiffness: 5,
+                damping: 1,
               }}
             >
               <Link
