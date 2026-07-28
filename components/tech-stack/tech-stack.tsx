@@ -1,6 +1,7 @@
 import { Container } from "@/components/shared/container";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { Reveal } from "@/components/animations/reveal";
+import { motion } from "framer-motion";
 
 const categories = [
   {
@@ -34,10 +35,18 @@ export function TechStack() {
   
           <div className="mt-20 grid gap-8 md:grid-cols-2">
             {categories.map((category) => (
-              <div
+              <motion.div
                 key={category.title}
-                className="rounded-3xl border border-white/10 bg-white/5 p-8"
-              >
+                  whileHover={{
+                    y: -6,
+                    scale: 1.02,
+                  }}
+                  transition={{
+                    duration: 0.25,
+                  }}
+                  // className="rounded-3xl border border-white/10 transition-all duration-300 hover:border-violet-500/40 bg-white/5 p-8"
+                  className="rounded-3xl border border-white/10 bg-white/5 p-8 transition-all duration-300 hover:border-violet-500/40 hover:shadow-[0_20px_60px_rgba(139,92,246,0.15)]"
+                >
                 <h3 className="mb-6 text-xl font-semibold text-white">
                   {category.title}
                 </h3>
@@ -52,7 +61,7 @@ export function TechStack() {
                     </span>
                   ))}
                 </div>
-              </div>
+              </motion.div>
             ))}
           </div>
         </Container>

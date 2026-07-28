@@ -12,7 +12,7 @@ const links = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-white/10 py-10">
+    <footer className="border-t border-white/10 py-12">
       <Reveal>
         <Container>
           <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
@@ -31,7 +31,7 @@ export function Footer() {
                 <Link
                   key={link.label}
                   href={link.href}
-                  className="text-slate-400 transition hover:text-violet-400"
+                  className="text-slate-400 transition-colors duration-300 hover:text-violet-400"
                 >
                   {link.label}
                 </Link>
@@ -39,7 +39,8 @@ export function Footer() {
             </nav>
             
             <p className="text-sm text-slate-500">
-              © {new Date().getFullYear()} Temi Titiloye
+              {/* © {new Date().getFullYear()} Temi Titiloye */}
+              © 2026 Temi Titiloye. All rights reserved.
             </p>
           </div>
         </Container>

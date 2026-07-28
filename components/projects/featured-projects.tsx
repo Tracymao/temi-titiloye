@@ -4,6 +4,7 @@ import { ProjectCard } from "@/components/projects/project-card";
 import { Reveal } from "@/components/animations/reveal";
 import { projects } from "@/data/projects";
 
+
 export function FeaturedProjects() {
   return (
     <section id="projects" className="py-32">
@@ -15,6 +16,18 @@ export function FeaturedProjects() {
           />
   
           <div className="mt-20 grid gap-8 lg:grid-cols-2">
+
+    {/* <Stagger className="mt-20 grid gap-8 lg:grid-cols-2">
+  {projects.map((project) => (
+    <Reveal
+      key={project.title}
+      direction="scale"
+    >
+      <ProjectCard project={project} />
+    </Reveal>
+  ))}
+</Stagger> */}
+
             {projects.map((project) => (
            <ProjectCard
             key={project.title}

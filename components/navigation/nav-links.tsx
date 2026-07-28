@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { useActiveSection } from "@/hooks/use-active-section";
-import { motion, useScroll, useMotionValueEvent } from "framer-motion";
+import { motion } from "framer-motion";
 
 const links = [
   { label: "About", href: "#about" },

@@ -1,11 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import {
-  motion,
-  useMotionValue,
-  useSpring,
-} from "framer-motion";
+import { motion, useMotionValue, useSpring, } from "framer-motion";
 
 import type { Project } from "@/types/project";
 import { ProjectImage } from "./project-image";

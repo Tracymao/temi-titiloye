@@ -21,13 +21,13 @@ export function HeroContent() {
             initial="hidden"
             animate="visible">
             <motion.p variants={fadeUp}
-              className="mb-4 text-sm font-medium uppercase tracking-[0.3em] text-violet-400">
+              className="hero-eyebrow mb-4 text-sm font-medium uppercase tracking-[0.3em] text-violet-400">
 
               Data Engineer · Cloud · Analytics · AI
             </motion.p>
 
             <motion.h1
-              className="font-heading text-5xl font-bold leading-tight text-white md:text-7xl lg:text-8xl">
+              className="hero-title font-heading text-5xl font-bold leading-tight text-white md:text-7xl lg:text-8xl">
               <span className="block overflow-hidden">
                 <motion.span
                   className="block"
@@ -50,13 +50,13 @@ export function HeroContent() {
             </motion.h1>
 
             <motion.p variants={fadeUp}
-              className="mt-8 max-w-2xl text-lg leading-8 text-slate-300">
+              className="hero-description mt-8 max-w-2xl text-lg leading-8 text-slate-300">
               {/* Building the invisible systems behind extraordinary products. */}
               Designing scalable data platforms that transform complex data into reliable insights for modern businesses.
             </motion.p>
             
             <motion.p variants={fadeUp}
-              className="mt-6 max-w-2xl text-slate-400">
+              className="hero-description mt-6 max-w-2xl text-slate-400">
               {/* I design and build resilient data platforms that transform raw information into trusted insights—helping organizations make faster, smarter decisions. */}
               I build cloud-native data solutions, engineer reliable pipelines, and create analytics platforms that help organizations make smarter decisions.
             </motion.p>

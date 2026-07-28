@@ -87,7 +87,8 @@ export function MagneticButton({
         damping: 18,
       }}
       
-      className="inline-flex"
+      //className="inline-flex"
+      className="inline-block cursor-pointer"
     >
       {children}
     </motion.div>

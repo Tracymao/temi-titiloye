@@ -9,8 +9,8 @@ export function Contact() {
         <Container>
           <SectionHeading
             eyebrow="Contact"
-            title="Let's start a conversation."
-            description="I'm always open to discussing new opportunities, collaborations, and interesting data engineering challenges."
+            title="Let&apos;s start a conversation."
+            description="I&apos;m always open to discussing new opportunities, collaborations, and interesting data engineering challenges."
           />
 
           <div className="mt-20 grid gap-12 lg:grid-cols-2">
@@ -52,8 +52,8 @@ export function Contact() {
 
             <div className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-xl">
               <p className="text-slate-300 leading-8">
-                If you're looking for someone who enjoys solving complex data
-                problems and building reliable, scalable systems, let's connect.
+                If you&apos;re looking for someone who enjoys solving complex data
+                problems and building reliable, scalable systems, let&apos;s connect.
               </p>
             </div>
           </div>
