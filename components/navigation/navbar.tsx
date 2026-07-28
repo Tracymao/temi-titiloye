@@ -10,6 +10,7 @@ import { MobileMenu } from "@/components/navigation/mobile-menu";
 import { MobileToggle } from "@/components/navigation/mobile-toggle";
 
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
+import { ProgressBar } from "@/components/navigation/progress-bar";
 import { slideDown } from "@/lib/animations";
 
 
@@ -25,15 +26,14 @@ export function Navbar() {
   });
 
   return (
+    <>
+    <ProgressBar />
+
     <motion.header
+      variants={slideDown}
+      initial="hidden"
+      animate="visible"
       className="fixed inset-x-0 top-0 z-50"
-      animate={{
-        y: scrolled ? 10 : 0,
-      }}
-      transition={{
-        duration: 0.35,
-        ease: "easeOut",
-      }}
     >
 
       <Container>
@@ -51,35 +51,43 @@ export function Navbar() {
             transition={{
               duration: 0.3,
             }}
-            className="
-              mt-6
-              flex
-              h-16
-              items-center
-              justify-between
-              rounded-full
-              border
-              px-6
-              backdrop-blur-xl"
+            className={`
+              flex h-16 items-center justify-between rounded-full px-6
+              transition-all duration-500
+              ${
+                scrolled
+                  ? "border-white/20 bg-black/60 shadow-2xl backdrop-blur-2xl"
+                  : "border-white/10 bg-white/5 backdrop-blur-xl"
+              }
+              `}
             >
             <motion.div
-               whileHover={{
-                 scale: 1.08,
-                 rotate: -3,
-               }}
-               whileTap={{
-                 scale: 0.96,
-               }}
-              >
+              whileHover={{
+                scale: 1.08,
+                rotate: -4,
+              }}
+              whileTap={{
+                scale: 0.95,
+              }}
+              transition={{
+                type: "spring",
+                stiffness: 400,
+                damping: 18,
+              }}
+            >
               <Link
                 href="/"
-                className="font-heading text-lg font-semibold tracking-tight text-white"
+                className="font-heading text-lg font-bold tracking-tight text-white"
               >
                 TT
               </Link>
             </motion.div>
 
-            <div className="hidden items-center gap-8 md:flex">
+            {/* <div className="hidden items-center gap-8 md:flex">
+              <NavLinks />
+            </div> */}
+
+            <div className="hidden items-center rounded-full bg-white/5 p-1 gap-8 md:flex">
               <NavLinks />
             </div>
 
@@ -96,5 +104,6 @@ export function Navbar() {
         </div>
       </Container>
     </motion.header>
+    </>
   );
 }
