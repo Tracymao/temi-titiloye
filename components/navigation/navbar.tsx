@@ -64,19 +64,19 @@ export function Navbar() {
             <motion.div
               whileHover={{
                 scale: 1.08,
-                rotate: -4,
+                rotate: -6,
               }}
               whileTap={{
                 scale: 0.95,
               }}
               transition={{
                 type: "spring",
-                stiffness: 5,
-                damping: 1,
+                stiffness: 120,
+                damping: 20,
               }}
-            >
+              >
               <Link
-                href="/"
+                href="#"
                 className="font-heading text-lg font-bold tracking-tight text-white"
               >
                 TT

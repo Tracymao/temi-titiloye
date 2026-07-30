@@ -1,25 +1,23 @@
 import { Container } from "@/components/shared/container";
 import { HeroButtons } from "@/components/hero/hero-buttons";
 import { ScrollIndicator } from "@/components/hero/scroll-indicator";
+import { HeroImage } from "@/components/hero/hero-image";
 
 import { motion } from "framer-motion";
 
-import {
-  fadeUp,
-  staggerContainer,
-  revealLine,
-} from "@/lib/animations";
+import { fadeUp, staggerContainer, revealLine, } from "@/lib/animations";
 
 export function HeroContent() {
   return (
-    <Container className="relative z-10">
-      <div className="flex min-h-screen items-center pt-24">
-
+   <Container className="relative z-10">
+      <div className="flex min-h-screen flex-col items-center gap-16 pt-24 lg:flex-row lg:justify-between lg:gap-12">
+          {/* LEFT: TEXT */}
           <motion.div
             className="max-w-4xl"
             variants={staggerContainer}
             initial="hidden"
-            animate="visible">
+            animate="visible"
+            >
             <motion.p variants={fadeUp}
               className="hero-eyebrow mb-4 text-sm font-medium uppercase tracking-[0.3em] text-violet-400">
 
@@ -68,12 +66,14 @@ export function HeroContent() {
             </motion.div>
           </motion.div>
 
-        </div>
+          {/* RIGHT: IMAGE */}
+          <HeroImage />
 
+      </div>
 
-      <motion.div variants={fadeUp}>
-        <ScrollIndicator />
-      </motion.div>
+        <motion.div variants={fadeUp}>
+          <ScrollIndicator />
+        </motion.div>
     </Container>
   );
 }

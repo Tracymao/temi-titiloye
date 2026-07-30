@@ -8,12 +8,12 @@ export function MouseGlow() {
   const mouseY = useMotionValue(-500);
 
   const x = useSpring(mouseX, {
-    stiffness: 120,
+    stiffness: 100,
     damping: 20,
   });
 
   const y = useSpring(mouseY, {
-    stiffness: 120,
+    stiffness: 100,
     damping: 20,
   });
 

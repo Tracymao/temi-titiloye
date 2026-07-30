@@ -42,6 +42,17 @@ export function Footer() {
               {/* © {new Date().getFullYear()} Temi Titiloye */}
               © 2026 Temi Titiloye. All rights reserved.
             </p>
+
+              {/* <div class="social-links d-flex gap-3">
+                    <a target="_blank" href="https://github.com/Tracymao" class="text-muted text-decoration-none fs-5 hover-primary"><i class="fab fa-github"></i></a>
+                    <a target="_blank" href="https://linkedin.com/in/temi-titiloye" class="text-muted text-decoration-none fs-5 hover-primary"><i class="fab fa-linkedin"></i></a>
+                    <a target="_blank" href="https://linkedin.com/in/temi-titiloye" class="text-muted text-decoration-none fs-5 hover-primary"><i class="fab fa-linkedin"></i> temi-titiloye</a>
+                     <br>
+                    <a target="_blank" href="https://wa.me/+2347015140653" class="text-muted text-decoration-none fs-5 hover-primary"><i class="fab fa-whatsapp"></i> +2347015140653</a>
+                    <br>
+                    <a target="_blank" href="mailto:temititiloye@gmail.com/" class="text-muted text-decoration-none fs-5 hover-primary"><i class="fab fa-envelope"></i> temititiloye@gmail.com</a>
+                </div> */}
+
           </div>
         </Container>
       </Reveal>
