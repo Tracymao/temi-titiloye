@@ -1,0 +1,26 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="violet" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#6D28D9"/>
+<stop offset="55%" stop-color="#8B5CF6"/>
+<stop offset="100%" stop-color="#A78BFA"/>
+</linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#A78BFA" stop-opacity="0.55"/>
+<stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#12081F"/>
+<stop offset="100%" stop-color="#070510"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="200" height="200" rx="42" fill="url(#bgGrad)"/>
+<circle cx="100" cy="100" r="86" fill="none" stroke="url(#violet)" stroke-width="9"/>
+<path d="M44.0,46 L88.0,46 L95.0,53 L95.0,72 L37.0,72 L37.0,53 Z" fill="#F7F5FF"/>
+<path d="M52.0,72 L80.0,72 L66,160 Z" fill="#F7F5FF"/>
+<path d="M112.0,46 L156.0,46 L163.0,53 L163.0,72 L105.0,72 L105.0,53 Z" fill="#F7F5FF"/>
+<path d="M120.0,72 L148.0,72 L134,160 Z" fill="#F7F5FF"/>
+<circle cx="155.28" cy="34.12" r="28.8" fill="url(#glow)"/>
+<circle cx="155.28" cy="34.12" r="12" fill="url(#violet)"/>
+<circle cx="155.28" cy="34.12" r="5.0" fill="#E9E4FF"/>
+</svg>

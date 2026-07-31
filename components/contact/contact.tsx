@@ -21,10 +21,10 @@ export function Contact() {
                 </p>
 
                 <a
-                  href="mailto:your@email.com"
+                  href="mailto:temititiloye@gmail.com"
                   className="mt-2 block text-2xl font-semibold text-white hover:text-violet-400"
                 >
-                  your@email.com
+                  Temititiloye@gmail.com
                 </a>
               </div>
 

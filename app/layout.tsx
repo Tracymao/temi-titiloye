@@ -3,6 +3,7 @@ import { Inter, Sora } from "next/font/google";
 import "./globals.css";
 import { SmoothScroll } from "@/components/providers/smooth-scroll";
 import { CursorGlow } from "@/components/animations/cursor-glow";
+import { BackToTop } from "@/components/shared/back-to-top";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -24,6 +25,12 @@ export const metadata: Metadata = {
 
   description:
     "Data Engineer specialising in cloud platforms, analytics engineering, AI and scalable data solutions.",
+
+  icons: {
+    icon: "/icon.png",
+    apple: "/apple-icon.png",
+    shortcut: "/favicon.ico",
+  },
 
   keywords: [
     "Data Engineer",
@@ -102,6 +109,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${inter.variable} ${sora.variable}`}>
         <CursorGlow />
+        <BackToTop />
         <SmoothScroll>
           {children}
         </SmoothScroll>

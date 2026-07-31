@@ -1,4 +1,7 @@
 import Link from "next/link";
+import {  FaGithub, FaLinkedin, FaWhatsapp, } from "react-icons/fa";
+import { MdEmail } from "react-icons/md";
+
 import { Container } from "@/components/shared/container";
 import { Reveal } from "@/components/animations/reveal";
 
@@ -8,6 +11,29 @@ const links = [
   { label: "Projects", href: "#projects" },
   { label: "Tech Stack", href: "#tech-stack" },
   { label: "Contact", href: "#contact" },
+];
+
+const socialLinks = [
+  {
+    label: "GitHub",
+    href: "https://github.com/Tracymao",
+    icon: FaGithub,
+  },
+  {
+    label: "LinkedIn",
+    href: "https://linkedin.com/in/temi-titiloye",
+    icon: FaLinkedin,
+  },
+  {
+    label: "WhatsApp",
+    href: "https://wa.me/447899087148",
+    icon: FaWhatsapp,
+  },
+  {
+    label: "Email",
+    href: "mailto:temititiloye@gmail.com",
+    icon: MdEmail,
+  },
 ];
 
 export function Footer() {
@@ -26,32 +52,39 @@ export function Footer() {
               </p>
             </div>
     
-            <nav className="flex flex-wrap justify-center gap-6">
-              {links.map((link) => (
-                <Link
-                  key={link.label}
-                  href={link.href}
-                  className="text-slate-400 transition-colors duration-300 hover:text-violet-400"
-                >
-                  {link.label}
-                </Link>
-              ))}
-            </nav>
-            
-            <p className="text-sm text-slate-500">
+            <div className="flex flex-col items-center gap-6 md:items-end">
+              <nav className="flex flex-wrap justify-center gap-6">
+                {links.map((link) => (
+                  <Link
+                    key={link.label}
+                    href={link.href}
+                    className="text-slate-400 transition hover:text-violet-400"
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </nav>
+              
+              <div className="flex items-center gap-4">
+                {socialLinks.map(({ label, href, icon: Icon }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={label}
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-400 transition-all duration-300 hover:-translate-y-1 hover:border-violet-500/40 hover:bg-violet-500/10 hover:text-violet-400"
+                  >
+                    <Icon size={18} />
+                  </a>
+                ))}
+              </div>
+              
+              <p className="text-sm text-slate-500">
               {/* © {new Date().getFullYear()} Temi Titiloye */}
               © 2026 Temi Titiloye. All rights reserved.
             </p>
-
-              {/* <div class="social-links d-flex gap-3">
-                    <a target="_blank" href="https://github.com/Tracymao" class="text-muted text-decoration-none fs-5 hover-primary"><i class="fab fa-github"></i></a>
-                    <a target="_blank" href="https://linkedin.com/in/temi-titiloye" class="text-muted text-decoration-none fs-5 hover-primary"><i class="fab fa-linkedin"></i></a>
-                    <a target="_blank" href="https://linkedin.com/in/temi-titiloye" class="text-muted text-decoration-none fs-5 hover-primary"><i class="fab fa-linkedin"></i> temi-titiloye</a>
-                     <br>
-                    <a target="_blank" href="https://wa.me/+2347015140653" class="text-muted text-decoration-none fs-5 hover-primary"><i class="fab fa-whatsapp"></i> +2347015140653</a>
-                    <br>
-                    <a target="_blank" href="mailto:temititiloye@gmail.com/" class="text-muted text-decoration-none fs-5 hover-primary"><i class="fab fa-envelope"></i> temititiloye@gmail.com</a>
-                </div> */}
+            </div>
 
           </div>
         </Container>

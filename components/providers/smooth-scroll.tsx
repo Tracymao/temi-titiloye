@@ -11,24 +11,24 @@ export function SmoothScroll({
   children,
 }: SmoothScrollProps) {
   useEffect(() => {
-    const lenis = new Lenis({
-      duration: 1.2,
-      smoothWheel: true,
-      wheelMultiplier: 1,
-      touchMultiplier: 1.5,
-    });
+  const lenis = new Lenis({
+    duration: 0.4,
+    smoothWheel: true,
+    wheelMultiplier: 1.1,
+    touchMultiplier: 1.15,
+  });
 
-    function raf(time: number) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    }
-
+  function raf(time: number) {
+    lenis.raf(time);
     requestAnimationFrame(raf);
+  }
 
-    return () => {
-      lenis.destroy();
-    };
-  }, []);
+  requestAnimationFrame(raf);
+
+  return () => {
+    lenis.destroy();
+  };
+}, []);
 
   return <>{children}</>;
 }
