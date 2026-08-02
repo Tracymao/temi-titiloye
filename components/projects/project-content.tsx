@@ -17,7 +17,27 @@ export function ProjectContent({
       </h3>
 
       <p className="mt-4 leading-8 text-slate-400">
-        {project.description}
+        {project.description_head_p}
+      </p>
+
+      <p className="mt-4 leading-8 text-slate-400">
+        {project.description_body_p}
+      </p>
+
+      <p className="mt-4 leading-8 text-slate-400">
+        {project.description_head_s}
+      </p>
+
+      <p className="mt-4 leading-8 text-slate-400">
+        {project.description_body_s}
+      </p>
+
+      <p className="mt-4 leading-8 text-slate-400">
+        {project.description_head_i}
+      </p>
+
+      <p className="mt-4 leading-8 text-slate-400">
+        {project.description_body_i}
       </p>
 
       <ProjectTags

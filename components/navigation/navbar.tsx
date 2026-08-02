@@ -12,6 +12,7 @@ import { MobileToggle } from "@/components/navigation/mobile-toggle";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
 import { ProgressBar } from "@/components/navigation/progress-bar";
 import { slideDown } from "@/lib/animations";
+import { Logo } from "@/components/shared/logo";
 
 
 export function Navbar() {
@@ -75,11 +76,14 @@ export function Navbar() {
                 damping: 20,
               }}
               >
-              <Link
+              {/* <Link
                 href="#"
                 className="font-heading text-lg font-bold tracking-tight text-white"
               >
                 TT
+              </Link> */}
+              <Link href="/" aria-label="Temi Titiloye Home">
+                <Logo className="h-9 w-auto" />
               </Link>
             </motion.div>
 
