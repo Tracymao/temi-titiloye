@@ -17,9 +17,7 @@ export function CTA() {
             </h2>
     
             <p className="mx-auto mt-8 max-w-2xl text-lg leading-8 text-slate-300">
-              Whether you&apos;re building a modern data platform, improving analytics,
-              or exploring AI-driven solutions, I&apos;d love to hear about your
-              project.
+              Whether you&apos;re modernising your data platform, building cloud-native pipelines, or unlocking insights through analytics and AI, I&apos;d love to discuss how I can help.
             </p>
     
             <Link

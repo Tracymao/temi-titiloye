@@ -1,13 +1,22 @@
-export interface Project {
+export type Project = {
+  slug: string;
   title: string;
-  description_head_p: string;
-  description_body_p: string;
-  description_head_s: string;
-  description_body_s: string;
-  description_head_i: string;
-  description_body_i: string;
+  summary: string;
   image: string;
+
+  type:
+    | "Professional Experience"
+    | "Portfolio Project"
+    | "Concept Demonstration";
+
   technologies: string[];
+
+  challenge: string;
+  approach: string;
+  features: string[];
+  results: string[];
+  lessons: string;
+
   github?: string;
   live?: string;
-}
+};

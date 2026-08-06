@@ -16,25 +16,41 @@ export function FeaturedProjects() {
           />
   
           <div className="mt-20 grid gap-8 lg:grid-cols-2">
-
-    {/* <Stagger className="mt-20 grid gap-8 lg:grid-cols-2">
-  {projects.map((project) => (
-    <Reveal
-      key={project.title}
-      direction="scale"
-    >
-      <ProjectCard project={project} />
-    </Reveal>
-  ))}
-</Stagger> */}
-
-            {projects.map((project) => (
+                {projects.map((project) => (
            <ProjectCard
             key={project.title}
             project={project}
           />
         ))}
           </div>
+
+            <p
+              className="
+                mx-auto
+                mt-14
+                max-w-3xl
+                text-center
+                text-sm
+                leading-7
+                text-slate-500
+              "
+            >
+              Projects include a combination of
+              <span className="text-violet-300">
+                {" "}professional experience
+              </span>,
+              <span className="text-violet-300">
+                {" "}portfolio projects
+              </span>,
+                and 
+              <span className="text-violet-300">
+                {" "}concept demonstrations
+              </span>
+                  {" "}designed to showcase practical approaches to modern
+                  data engineering, cloud infrastructure, analytics engineering,
+                  and AI solutions.
+            </p>
+
         </Container>
       </Reveal>
     </section>

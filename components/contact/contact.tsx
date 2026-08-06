@@ -22,9 +22,22 @@ export function Contact() {
 
                 <a
                   href="mailto:temititiloye@gmail.com"
-                  className="mt-2 block text-2xl font-semibold text-white hover:text-violet-400"
+                  className="mt-2 block font-semibold text-white hover:text-violet-400"
                 >
                   Temititiloye@gmail.com
+                </a>
+              </div>
+
+              <div>
+                <p className="text-sm uppercase tracking-widest text-violet-400">
+                  LinkedIn
+                </p>
+
+                <a
+                  href="https://www.linkedin.com/in/temi-titiloye/" target="_blank"
+                  className="mt-2 block font-semibold text-white hover:text-violet-400"
+                >
+                  /in/temi-titiloye
                 </a>
               </div>
 

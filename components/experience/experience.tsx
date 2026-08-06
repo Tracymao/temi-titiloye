@@ -4,18 +4,41 @@ import { Reveal } from "@/components/animations/reveal";
 
 const experience = [
   {
-    period: "2023 — Present",
-    role: "Regulatory Compliance Officer",
-    company: "The University of Manchester",
-    description:
-      "Supporting research compliance, export controls, dangerous goods, and regulatory governance while driving process improvements and data-informed decision making.",
+    period: "2025 — Present",
+    role: "Quality Assurance Analyst (Compliance & Governance)",
+    company: "Royal Mail Group",
+    description: [
+      "Managed supplier compliance workflows, ensuring timely resolution of operational issues and governance requirements. ",
+      "Produced monthly compliance and supplier performance reports that supported service review meetings and operational decision-making. ",
+      "Performed financial reconciliations, compliance checks, and variance analysis across ordering and invoicing processes. ",
+      "Maintained accurate CRM records and ensured high standards of data quality and operational integrity. ",
+      "Identified process improvement opportunities by analysing supplier feedback and implementing corrective actions. ",
+      "Supported nationwide operational compliance through data analysis, reporting, and governance activities."
+    ],
   },
   {
-    period: "2022 — 2023",
-    role: "People Services Administrator",
-    company: "CBRE",
-    description:
-      "Managed HR systems, compliance records, payroll support, and employee lifecycle data across multiple business functions.",
+    period: "2023 — 2025",
+    role: "Data & Compliance Analyst",
+    company: "Soccernity Ltd",
+    description: [
+      "Collected, cleansed, and analysed large datasets to support compliance monitoring and business decision-making. ",
+      "Designed dashboards to monitor compliance KPIs, supplier performance, and operational risks. ", 
+      "Conducted data quality reviews, compliance audits, and GDPR checks. ",
+      "Collaborated with Finance, Operations, and IT teams to strengthen governance controls. ",
+      "Supported investigations and risk assessments by producing evidence-based reports."
+      ],
+  },
+  {
+    period: "2021 — 2023",
+    role: "Compliance & Governance Officer",
+    company: "GotoHub",
+    description: [
+      "Developed governance frameworks aligned with organisational policies and regulatory requirements. ",
+      "Conducted compliance audits and risk assessments to improve operational controls. ",
+      "Produced executive dashboards and compliance reports highlighting trends and mitigation strategies. ",
+      "Supported internal investigations and delivered compliance awareness training. ",
+      "Collaborated across teams to embed governance into business processes."
+      ],
   },
 ];
 
