@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 const categories = [
   {
     title: "Languages",
-    items: ["Python", "SQL", "R", "JavaScript", "TypeScript"],
+    items: ["Python", "SQL", "R", "JavaScript", "TypeScript", "HTML", "CSS"],
   },
   {
     title: "Cloud & Data",
@@ -14,7 +14,7 @@ const categories = [
   },
   {
     title: "Tools",
-    items: ["Git", "Docker", "GitHub", "VS Code", "Linux"],
+    items: ["Git", "Docker", "GitHub", "Claude", "VS Code"],
   },
   {
     title: "AI & Analytics",
