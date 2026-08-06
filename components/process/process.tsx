@@ -8,25 +8,25 @@ const steps = [
     number: "01",
     title: "Discover",
     description:
-      "Understand the business problem, users, and available data.",
+      "Understand business objectives, users, and available data before writing a single line of code.",
   },
   {
     number: "02",
     title: "Design",
     description:
-      "Plan scalable architectures and reliable data pipelines.",
+      "Architect scalable data models, cloud infrastructure, and reliable pipelines.",
   },
   {
     number: "03",
     title: "Build",
     description:
-      "Develop, test, and deploy production-ready solutions.",
+      "Develop, test, automate, and deploy production-ready data solutions.",
   },
   {
     number: "04",
     title: "Optimize",
     description:
-      "Monitor performance and continuously improve systems.",
+      "Continuously monitor performance, improve reliability, and evolve systems as business needs change.",
   },
 ];
 

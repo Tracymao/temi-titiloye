@@ -10,15 +10,15 @@ export function About() {
           <SectionHeading
             eyebrow="About"
             title="Engineering reliable data systems."
-            description="I help organizations build scalable pipelines, modern analytics platforms, and cloud-native data solutions that turn raw information into trusted  business insights."
+            description="I am a Data Engineer passionate about building scalable data platforms that enable organisations to trust their data and make confident decisions."
           />
   
           <div className="mt-16 grid gap-10 md:grid-cols-2">
             <div>
               <p className="text-slate-300 leading-8">
-                With experience spanning regulatory compliance, analytics,
-                and data engineering, I enjoy solving complex data problems
-                through clean architecture and automation.
+                My background spans data engineering, cloud technologies, analytics, artificial intelligence, and regulatory compliance, giving me a unique perspective on designing systems that are not only performant but also secure, governed, and business-focused.
+                <br /><br />
+                I enjoy transforming fragmented data into reliable, production-ready solutions through modern cloud architectures, automated pipelines, and interactive analytics that deliver measurable value.
               </p>
             </div>
     
