@@ -48,8 +48,9 @@ export default async function ProjectPage({ params }: Props) {
              alt={project.title}
              width={1600}
              height={900}
-             className="h-[420px] w-full object-cover"
-             priority
+             className="rounded-3xl object-cover"
+             sizes="100vw"
+             priority={false}
            />
          </div>
 

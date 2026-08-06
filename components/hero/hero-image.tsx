@@ -22,9 +22,11 @@ export function HeroImage() {
         <Image
           src="/images/profile.jpg"
           alt="Temi Titiloye"
-          width={520}
-          height={680}
+          width={700}
+          height={980}
           priority
+          quality={75}
+          sizes="(max-width:768px) 100vw, 40vw"
           className="h-auto w-full object-cover"
         />
       </div>

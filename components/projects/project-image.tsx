@@ -11,7 +11,11 @@ export function ProjectImage({ project }: ProjectImageProps) {
       <Image
         src={project.image}
         alt={project.title}
-        fill
+        width={1400}
+        height={900}
+        loading="lazy"
+        sizes="(max-width:1024px) 100vw, 50vw"
+        //fill
         className="
         object-cover
         transition-all
