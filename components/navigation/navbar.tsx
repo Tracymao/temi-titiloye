@@ -30,10 +30,13 @@ export function Navbar() {
     <>
     <ProgressBar />
 
-    <motion.header
+    {/* <motion.header
       variants={slideDown}
       initial="hidden"
       animate="visible"
+      className="fixed inset-x-0 top-0 z-50"
+    > */}
+    <motion.header
       className="fixed inset-x-0 top-0 z-50"
     >
 
@@ -82,7 +85,7 @@ export function Navbar() {
               >
                 TT
               </Link> */}
-              <Link href="/" aria-label="Temi Titiloye Home">
+              <Link href="#" aria-label="Temi Titiloye Home">
                 <Logo className="h-9 w-auto" />
               </Link>
             </motion.div>
@@ -91,7 +94,11 @@ export function Navbar() {
               <NavLinks />
             </div> */}
 
-            <div className="hidden items-center rounded-full bg-white/5 p-1 gap-8 md:flex">
+            {/* <div className="hidden items-center rounded-full bg-white/5 p-1 gap-8 md:flex">
+              <NavLinks />
+            </div> */}
+
+            <div className="hidden items-center gap-8 rounded-full bg-white/5 p-1 lg:flex">
               <NavLinks />
             </div>
 
