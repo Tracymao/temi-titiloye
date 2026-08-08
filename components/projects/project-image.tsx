@@ -7,25 +7,16 @@ type ProjectImageProps = {
 
 export function ProjectImage({ project }: ProjectImageProps) {
   return (
-    <div className="relative aspect-video overflow-hidden rounded-2xl">
+    <div className="relative aspect-[16/9] overflow-hidden rounded-2xl">
       <Image
         src={project.image}
         alt={project.title}
-        width={1400}
-        height={900}
-        loading="lazy"
-        sizes="(max-width:1024px) 100vw, 50vw"
-        //fill
-        className="
-        object-cover
-        transition-all
-        duration-700
-        group-hover:scale-110
-        group-hover:-translate-y-2"
+        fill
+        className="object-cover transition-transform duration-700 group-hover:scale-105"
+        sizes="(max-width: 1024px) 100vw, 50vw"
       />
 
-      {/* Gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
     </div>
   );
 }

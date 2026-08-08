@@ -49,13 +49,11 @@ export function HeroContent() {
 
             <motion.p variants={fadeUp}
               className="hero-description mt-8 max-w-2xl text-lg leading-8 text-slate-300">
-              {/* Building the invisible systems behind extraordinary products. */}
               Designing cloud-native data platforms that transform complex data into trusted business intelligence.
             </motion.p>
             
             <motion.p variants={fadeUp}
               className="hero-description mt-6 max-w-2xl text-slate-400">
-              {/* I design and build resilient data platforms that transform raw information into trusted insights—helping organizations make faster, smarter decisions. */}
               I design and build scalable data platforms, engineer reliable pipelines, and deliver analytics solutions that help organisations make faster, smarter, and more confident decisions.
             </motion.p>
             

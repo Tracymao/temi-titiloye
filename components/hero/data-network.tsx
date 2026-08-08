@@ -162,28 +162,23 @@ export function DataNetwork() {
         const active = distance < 12;
       
         return (
-          <motion.circle
-            key={node.id}
-            cx={node.x}
-            cy={node.y}
-            r={active ? 1.0 : 0.7}
-            fill={active ? "#E9D5FF" : "#A78BFA"}
-            filter="url(#nodeGlow)"
-            animate={{
-              cy: [
-                node.y,
-                node.y - 0.8,
-                node.y + 0.8,
-                node.y,
-              ],
-            }}
-            transition={{
-              duration: 6 + (node.id % 3),
-              repeat: Infinity,
-              ease: "easeInOut",
-              delay: node.id * 0.15,
-            }}
-          />
+        <motion.circle
+          key={node.id}
+          cx={node.x}
+          cy={node.y}
+          r={active ? 1.0 : 0.7}
+          fill={active ? "#E9D5FF" : "#A78BFA"}
+          filter="url(#nodeGlow)"
+          animate={{
+            opacity: [0.7, 1, 0.7],
+          }}
+          transition={{
+            duration: 6 + (node.id % 3),
+            repeat: Infinity,
+            ease: "easeInOut",
+            delay: node.id * 0.15,
+          }}
+        />  
         );
       })}
       </g>

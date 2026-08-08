@@ -1,7 +1,11 @@
 "use client";
 
 import { useRef } from "react";
-import { motion, useMotionValue, useSpring, } from "framer-motion";
+import {
+  motion,
+  useMotionValue,
+  useSpring,
+} from "framer-motion";
 
 import type { Project } from "@/types/project";
 import { ProjectImage } from "./project-image";
@@ -12,10 +16,8 @@ type ProjectCardProps = {
   project: Project;
 };
 
-export function ProjectCard({
-  project,
-}: ProjectCardProps) {
-  const cardRef = useRef<HTMLDivElement>(null);
+export function ProjectCard({ project }: ProjectCardProps) {
+  const cardRef = useRef<HTMLElement>(null);
 
   const mouseX = useMotionValue(0);
   const mouseY = useMotionValue(0);
@@ -29,6 +31,34 @@ export function ProjectCard({
     stiffness: 180,
     damping: 20,
   });
+
+  function handleMouseMove(e: React.MouseEvent<HTMLElement>) {
+    if (!cardRef.current) return;
+
+    const rect = cardRef.current.getBoundingClientRect();
+
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    mouseX.set(x);
+    mouseY.set(y);
+
+    const rotateAmount = 8;
+
+    rotateX.set(
+      ((y - rect.height / 2) / rect.height) * -rotateAmount
+    );
+
+    rotateY.set(
+      ((x - rect.width / 2) / rect.width) * rotateAmount
+    );
+  }
+
+  function handleMouseLeave() {
+    rotateX.set(0);
+    rotateY.set(0);
+  }
+
   return (
     <motion.article
       ref={cardRef}
@@ -54,6 +84,7 @@ export function ProjectCard({
         hover:border-violet-500/40
         hover:shadow-[0_30px_90px_rgba(139,92,246,.22)]
         will-change-transform
+        touch-auto
       "
     >
       <ProjectSpotlight
@@ -63,52 +94,23 @@ export function ProjectCard({
 
       <div
         className="
-        absolute
-        inset-0
-        rounded-3xl
-        opacity-0
-        transition-opacity
-        duration-500
-        group-hover:opacity-100
-        pointer-events-none
-        bg-[linear-gradient(135deg,rgba(139,92,246,.35),transparent_35%,transparent_65%,rgba(168,85,247,.35))]
-        [mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)]
-        p-[1px]"
+          pointer-events-none
+          absolute
+          inset-0
+          rounded-3xl
+          bg-[linear-gradient(135deg,rgba(139,92,246,.35),transparent_35%,transparent_65%,rgba(168,85,247,.35))]
+          opacity-0
+          p-[1px]
+          transition-opacity
+          duration-500
+          group-hover:opacity-100
+          [mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)]
+        "
       />
+
       <ProjectImage project={project} />
 
       <ProjectContent project={project} />
     </motion.article>
   );
-
-  function handleMouseMove(
-  e: React.MouseEvent<HTMLDivElement>
-) {
-  if (!cardRef.current) return;
-
-  const rect = cardRef.current.getBoundingClientRect();
-
-  const x = e.clientX - rect.left;
-  const y = e.clientY - rect.top;
-
-  mouseX.set(x);
-  mouseY.set(y);
-
-  const rotateAmount = 8;
-
-  rotateX.set(
-    ((y - rect.height / 2) / rect.height) *
-      -rotateAmount
-  );
-
-  rotateY.set(
-    ((x - rect.width / 2) / rect.width) *
-      rotateAmount
-  );
-}
-
-function handleMouseLeave() {
-  rotateX.set(0);
-  rotateY.set(0);
-}
 }

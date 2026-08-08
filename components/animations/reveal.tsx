@@ -1,9 +1,12 @@
 "use client";
 
 import { motion } from "framer-motion";
-import {fadeUp, fadeLeft, fadeRight, scaleIn,} from "@/lib/animations";
-
-// const OFFSET = 40;
+import {
+  fadeUp,
+  fadeLeft,
+  fadeRight,
+  scaleIn,
+} from "@/lib/animations";
 
 type RevealProps = {
   children: React.ReactNode;
@@ -18,41 +21,22 @@ export function Reveal({
   className,
   direction = "up",
 }: RevealProps) {
-
-const variants = {
+  const variants = {
     up: fadeUp,
     left: fadeLeft,
     right: fadeRight,
     scale: scaleIn,
+  };
 
-  // const initial = {
-  // opacity: 0,
-  // y: direction === "up" ? OFFSET : 0,
-  // x:
-  //   direction === "left"
-  //     ? -OFFSET
-  //     : direction === "right"
-  //     ? OFFSET
-  //     : 0,
-};
   return (
     <motion.div
-
-    className={className}
+      className={className}
       variants={variants[direction]}
       initial="hidden"
       whileInView="visible"
-
-      // className={className}
-      // initial={initial}
-      // whileInView={{
-      //  opacity: 1,
-      //  x: 0,
-      //  y: 0,
-      // }}
       viewport={{
         once: true,
-        amount: 0.25,
+        amount: 0.1,
       }}
       transition={{
         duration: 0.8,

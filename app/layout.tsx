@@ -8,15 +8,17 @@ import { BackToTop } from "@/components/shared/back-to-top";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
 });
 
 const sora = Sora({
   subsets: ["latin"],
   variable: "--font-sora",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://temi-titiloye.vercel.app/"), 
+  metadataBase: new URL("https://temi-titiloye.vercel.app"), 
 
   title: {
     default: "Temi Titiloye | Data Engineer",
@@ -107,11 +109,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${sora.variable}`}>
-        <CursorGlow />
-        <BackToTop />
+      <body className={`${inter.variable} ${sora.variable} font-sans bg-slate-950 text-white antialiased`}>
+        
         <SmoothScroll>
+          <CursorGlow />
+
           {children}
+
+          <BackToTop />
         </SmoothScroll>
       </body>
     </html>
