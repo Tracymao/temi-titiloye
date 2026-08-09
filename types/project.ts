@@ -1,6 +1,7 @@
 export type Project = {
   slug: string;
   title: string;
+  featured: boolean;
   summary: string;
   image: string;
 
@@ -8,7 +9,7 @@ export type Project = {
     | "Professional Experience"
     | "Portfolio Project"
     | "Concept Demonstration";
-
+    
   technologies: string[];
 
   challenge: string;

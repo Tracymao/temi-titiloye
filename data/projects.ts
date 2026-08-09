@@ -7,6 +7,8 @@ export const projects: Project[] = [
 
   title: "Enterprise Compliance Intelligence Platform",
 
+  featured: true,
+
   type: "Professional Experience",
 
   summary:
@@ -53,6 +55,8 @@ export const projects: Project[] = [
   slug: "ai-document-intelligence",
 
   title: "AI Document Intelligence Platform",
+
+  featured: true,
 
   type: "Portfolio Project",
 
@@ -102,6 +106,8 @@ export const projects: Project[] = [
 
   title: "Cloud Data Lake & Analytics Platform",
 
+  featured: true,
+
   type: "Portfolio Project",
 
   summary:
@@ -149,6 +155,8 @@ export const projects: Project[] = [
   slug: "customer-analytics-platform",
 
   title: "Customer Analytics & Marketing Intelligence",
+
+  featured: true,
 
   type: "Portfolio Project",
 
@@ -198,6 +206,8 @@ export const projects: Project[] = [
 
   title: "Financial Risk & Fraud Analytics",
 
+  featured: false,
+
   type: "Concept Demonstration",
 
   summary:
@@ -245,6 +255,8 @@ export const projects: Project[] = [
   slug: "predictive-maintenance-platform",
 
   title: "AI-Powered Predictive Maintenance Platform",
+
+  featured: false,
 
   type: "Concept Demonstration",
 
