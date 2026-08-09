@@ -18,7 +18,7 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://temi-titiloye.vercel.app"), 
+  metadataBase: new URL("https://temi-titiloye.vercel.app"),
 
   title: {
     default: "Temi Titiloye | Data Engineer",

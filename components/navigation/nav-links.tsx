@@ -24,12 +24,12 @@ export function NavLinks({
   const activeSection = useActiveSection();
   return (
     <>
+    <ul className={mobile ? "flex flex-col gap-4" : "flex items-center gap-2"}>
       {links.map((link) => (
         <motion.li
            key={link.label}
-           whileHover={{
-             y: -2,
-           }}
+           className="relative"
+           whileHover={{ y: -2 }}
           >
             <div key={link.href} className="relative">
               {activeSection === link.href.replace("#", "") && (
@@ -85,6 +85,7 @@ export function NavLinks({
             </div>
         </motion.li>
       ))}
+    </ul>
     </>
   );
 }
