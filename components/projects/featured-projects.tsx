@@ -3,6 +3,8 @@ import { SectionHeading } from "@/components/shared/section-heading";
 import { ProjectCard } from "@/components/projects/project-card";
 import { Reveal } from "@/components/animations/reveal";
 import { projects } from "@/data/projects";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 
 export function FeaturedProjects() {
@@ -16,12 +18,27 @@ export function FeaturedProjects() {
           />
 
           <div className="mt-20 grid gap-8 lg:grid-cols-2">
-                {projects.map((project) => (
-           <ProjectCard
-            key={project.title}
-            project={project}
-          />
-        ))}
+            {projects
+               .filter((project) => project.featured)
+               .map((project) => (
+                 <ProjectCard
+                   key={project.slug}
+                   project={project}
+                 />
+               ))}
+          </div>
+
+          <div className="mt-14 flex justify-center">
+           <Link
+             href="/projects"
+             className="group inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-6 py-3 text-sm font-medium text-slate-200 transition-all duration-300 hover:border-violet-500/40 hover:bg-violet-500/10 hover:text-violet-300"
+           >
+             View All Projects
+             <ArrowRight
+               size={16}
+               className="transition-transform duration-300 group-hover:translate-x-1"
+             />
+           </Link>
           </div>
 
             <p

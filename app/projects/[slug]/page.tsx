@@ -75,7 +75,7 @@ export default async function ProjectPage({ params }: Props) {
          </p>
 
          <Link
-            href="/#projects"
+            href="/projects"
             className="inline-flex items-center text-violet-400 hover:text-violet-300 transition"
           >
             ← Back to Projects

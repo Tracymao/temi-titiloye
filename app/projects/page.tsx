@@ -14,7 +14,7 @@ export default function ProjectsPage() {
         {/* Back to homepage */}
         <Reveal>
           <Link
-            href="/#projects"
+            href="/"
             className="mb-12 inline-flex items-center gap-2 text-sm text-slate-400 transition-colors hover:text-violet-300"
           >
             <ArrowLeft size={16} />
